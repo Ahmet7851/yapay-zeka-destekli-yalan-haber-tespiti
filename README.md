@@ -1,13 +1,5 @@
 # 🛡️ Yapay Zeka Destekli Yalan Haber Tespiti - Gerçeklik Kalkanı
 
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-
-[![React](https://img.shields.io/badge/React-19.1.1-blue.svg)](https://reactjs.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.8.2-blue.svg)](https://www.typescriptlang.org/)
-[![Vite](https://img.shields.io/badge/Vite-6.2.0-green.svg)](https://vitejs.dev/)
-[![Google AI](https://img.shields.io/badge/Google%20AI-Gemini%202.0%20Flash-orange.svg)](https://ai.google.dev/)
-[![Supabase](https://img.shields.io/badge/Supabase-2.57.4-green.svg)](https://supabase.com/)
 
 **Gelişmiş yapay zeka ile haberlerin ve makalelerin güvenilirliğini saniyeler içinde analiz edin**
 
